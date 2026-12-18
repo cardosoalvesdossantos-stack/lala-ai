@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LALA AI</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #202020;
+    padding: 25px;
+    color: #b58aff;
+}
+
+.container {
+    padding: 30px 20px;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+input {
+    width: 85%;
+    padding: 15px;
+    border-radius: 12px;
+    border: none;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button {
+    padding: 14px 25px;
+    margin-top: 15px;
+    background: #925cff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#resposta {
+    margin-top: 25px;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💜 LALA AI</h1>
+    <p>Sua inteligência artificial pessoal</p>
+</header>
+
+<div class="container">
+
+    <h2>Olá! Seja bem-vindo(a)! ✨</h2>
+
+    <p>Eu sou a LALA AI. Como posso ajudar?</p>
+
+    <input
+        type="text"
+        id="pergunta"
+        placeholder="Digite sua mensagem..."
+    >
+
+    <br>
+
+    <button onclick="conversar()">Enviar</button>
+
+    <div id="resposta"></div>
+
+</div>
+
+<script>
+function conversar() {
+    let pergunta = document.getElementById("pergunta").value;
+
+    if (pergunta.trim() === "") {
+        alert("Digite uma mensagem!");
+        return;
+    }
+
+    document.getElementById("resposta").innerText =
+        "Você disse: " + pergunta +
+        "\n\nAinda estou aprendendo! 💜";
+
+    document.getElementById("pergunta").value = "";
+}
+</script>
+
+</body>
+</html> lala-ai
